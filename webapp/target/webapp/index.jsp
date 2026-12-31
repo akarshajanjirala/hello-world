@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Linux and DevOps Class1</title>
+    <title>Linux November Batch</title>
     <style>
         body {
             font-family: Arial, sans-serif;
